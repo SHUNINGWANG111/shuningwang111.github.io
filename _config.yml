@@ -1,0 +1,53 @@
+# ==============================================================
+#  Shuning Wang's personal website (shuningwang111.github.io)
+#  Theme: Minimal Light (https://github.com/yaoyao-liu/minimal-light)
+#  Edit the values below, save, commit, and push to update the site.
+# ==============================================================
+
+# Basic Information
+title: Shuning Wang
+position: M.S. Student in Systems Engineering
+affiliation: Johns Hopkins University
+affiliation_link: https://www.jhu.edu/
+email: swang416 (at) jh.edu
+
+# Search Engine Optimization (SEO)
+keywords: Shuning Wang, Johns Hopkins University, robotics, human-robot interaction, multi-agent systems, large language models, reinforcement learning
+description: Shuning Wang is an M.S. student in Systems Engineering at Johns Hopkins University, working on LLM-based multi-agent systems, human-robot interaction, and robot manipulation.
+canonical: https://shuningwang111.github.io/
+
+# Links
+# Remove the "#" at the start of a line to show that icon, and put in your own link.
+# google_scholar: https://scholar.google.com/citations?user=YOUR_ID
+cv_link: assets/files/CV_Shuning_Wang.pdf
+email_link: swang416@jh.edu
+github_link: https://github.com/SHUNINGWANG111
+linkedin: https://www.linkedin.com/in/shuning-wang-979190423/
+# twitter: https://twitter.com/YOUR_HANDLE
+
+# Images (e.g., your profile picture and your website's favicon)
+# Profile photo: assets/img/avatar.jpg (square works best).
+avatar: ./assets/img/avatar.jpg
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon-dark.png
+
+# Footnote: "Powered by Jekyll and Minimal Light theme."
+enable_footnote: true
+
+# Auto Dark Mode
+auto_dark_mode: true
+
+# Font: "Serif" or "Sans Serif"
+font: "Serif"
+
+# Google Analytics ID (optional)
+# google_analytics: G-XXXXXXXXXX
+
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - minimal-light.gemspec
+  - vendor/

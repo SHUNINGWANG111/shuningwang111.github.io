@@ -1,0 +1,65 @@
+# ==============================================================
+#  Publications
+#  To add a paper: copy one block (from "- title:" to the end of
+#  that block), paste it at the top of the right list, and edit it.
+#    conference_short  short badge text shown on the image (e.g. HRI)
+#    image             teaser figure, e.g. ./assets/img/my_paper.png
+#    page              link for the [Website] button
+#    pdf               link for the [Paper] button (also makes the title a link)
+#    code              link for the [Code] button
+#    bibtex            link for a [BibTeX] button (optional)
+#    notes             short highlight in red, e.g. Best Paper Award
+#  A link written as "#" still shows the button; delete the line to hide it.
+#  Indentation matters: use spaces, never tabs. If a text contains ": "
+#  (colon + space), wrap the whole text in double quotes.
+# ==============================================================
+
+main:
+
+  - title: "Towards Child-Centered Error Management In-the-Wild: Children's Reactions and Recovery Following Robot Errors"
+    authors: Shiye Cao*, <strong>Shuning Wang*</strong>, Victor Nikhil Antony, Leyun Kim, Chien-Ming Huang (*Equal contribution)
+    conference_short: HRI
+    conference: ACM/IEEE International Conference on Human-Robot Interaction <strong>(HRI)</strong>, 2027.
+    image: ./assets/img/pub_hri.jpg
+    page: "#"
+    pdf: "#"
+    code: "#"
+    notes: Accepted
+
+  - title: "ELLA: Generative AI-Powered Social Robots for Early Language Development at Home"
+    authors: Victor Nikhil Antony*, Shiye Cao*, <strong>Shuning Wang</strong>, Chien-Ming Huang (*Equal contribution)
+    conference_short: IDC
+    conference: ACM Interaction Design and Children Conference <strong>(IDC)</strong>, 2026.
+    image: ./assets/img/pub_ella.jpg
+    page: "#"
+    pdf: https://doi.org/10.1145/3773077.3806113
+    code: "#"
+
+  - title: "Multi-robot Collaborative SLAM Based on Optimized ORB"
+    authors: Liujun Wu, Yiheng Su, <strong>Shuning Wang</strong>, Alimjan Turghun, Jiayi Liu, Wenxin Liang
+    conference_short: CAC
+    conference: China Automation Congress <strong>(CAC)</strong>, IEEE, 2022.
+    image: ./assets/img/pub_slam.png
+    page: "#"
+    pdf: https://doi.org/10.1109/CAC57257.2022.10054713
+    code: "#"
+
+manuscripts:
+
+  - title: "Toward Socially Aware Intelligence: Robust Strategic Behavior for Foundation Model Agents in Multi-Agent Systems"
+    authors: <strong>Shuning Wang</strong>, Eric Mazumdar, Laixi Shi
+    conference_short: Preprint
+    conference: Manuscript in preparation.
+    image: ./assets/img/pub_strategic.png
+    page: "#"
+    pdf: ./assets/files/Socially_Aware_Intelligence.pdf
+    code: "#"
+
+  - title: "What Limits Fine-Grained Manipulation? Diagnosing Frontier Policies at the Part Level"
+    authors: J. Wang, X. Li, <strong>Shuning Wang</strong>, J. Xie, Y. Yin, Tianmin Shu
+    conference_short: RSS
+    conference: "Extended abstract submitted to Robotics: Science and Systems <strong>(RSS)</strong>, 2027."
+    image: ./assets/img/pub_partscope.png
+    page: "#"
+    pdf: "#"
+    code: "#"
