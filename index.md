@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am an M.S. student in Systems Engineering at Johns Hopkins University, where I work with [Prof. Laixi Shi](https://laixishi.github.io) and Prof. Eric Mazumdar (Caltech) on robust strategic behavior of LLM agents in multi-agent systems. I have also worked with Prof. Chien-Ming Huang on human–robot interaction and with Prof. Tianmin Shu on robot manipulation. I received my B.Eng. from Beijing Information Science & Technology University in 2024. **I am applying for Ph.D. programs starting Fall 2027.**
+I am an M.S. student in Systems Engineering at Johns Hopkins University, where I work with [Prof. Laixi Shi](https://laixishi.github.io) and Prof. Eric Mazumdar (Caltech) on robust strategic behavior of LLM agents in multi-agent systems. I have also worked with Prof. Chien-Ming Huang on human–robot interaction and with Prof. Tianmin Shu on robot manipulation. I received my B.Eng. from Beijing Information Science & Technology University in 2024.
 
 ## Research Interests
 
